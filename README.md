@@ -1,17 +1,39 @@
-# meals_app
+# Рецепти: Омилени и нотификации
 
-A new Flutter project.
+**Лука Милошев** | Индекс: **221116**
 
-## Getting Started
+Лабораториска вежба 3 по предметот *Мобилни информациски системи*.
+Надградба на апликацијата за рецепти од лабораториската 2
+([TheMealDB](https://www.themealdb.com/api.php)).
 
-This project is a starting point for a Flutter application.
+## Нови функционалности
 
-A few resources to get you started if this is your first Flutter project:
+- **Омилени рецепти:** срце на секоја картичка со јадење и посебен екран со сите омилени.
+- **Firebase:** проектот е поврзан со Firebase (`firebase_core`, `firebase_options.dart`).
+- **Нотификации:** Firebase Cloud Messaging. Закажана кампања праќа секој ден во 17:08
+  потсетник "Рецепт на денот". Допир на нотификацијата отвора рандом рецепт.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Од претходната вежба
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Категории со пребарување, јадења по категорија во grid со пребарување
+- Детален рецепт со слика, состојки, инструкции и YouTube линк
+- Рандом рецепт преку копче во AppBar
+
+## Структура
+
+```
+lib/
+  models/     # Category, Meal, MealDetail
+  services/   # ApiService, FavoritesService, NotificationService
+  screens/    # categories, meals, meal detail, favorites
+  widgets/    # CategoryCard, MealCard
+```
+
+## Стартување
+
+```
+flutter pub get
+flutter run
+```
+
+Нотификациите се тестирани на Android уред (Pixel 9).
