@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:meals_app/screens/favorites_screen.dart';
 import 'package:meals_app/screens/meal_detail_screen.dart';
 import 'package:meals_app/widgets/category_card.dart';
 import '../models/category.dart';
@@ -58,6 +59,16 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
                 MaterialPageRoute(
                   builder: (context) => MealDetailScreen(mealId: meal.id),
                 ),
+              );
+            },
+          ),
+          IconButton(
+            icon: const Icon(Icons.favorite),
+            tooltip: 'Омилени',
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const FavoritesScreen()),
               );
             },
           ),
